@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NexaCore Technology — Solusi teknologi terdepan untuk transformasi digital bisnis Anda. Kami menghadirkan inovasi melalui software development, cloud computing, dan AI solutions." />
+  <title>NexaCore Technology — Transformasi Digital Bisnis Anda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="logo" id="logo-link">
+        <div class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="url(#logoGrad)"/>
+            <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+            <circle cx="16" cy="16" r="3" fill="white"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4F46E5"/>
+                <stop offset="100%" stop-color="#7C3AED"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">NexaCore</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active" id="nav-home">Beranda</a>
+        <a href="#about" class="nav-link" id="nav-about">Tentang Kami</a>
+        <a href="#services" class="nav-link" id="nav-services">Layanan</a>
+        <a href="#team" class="nav-link" id="nav-team">Tim Kami</a>
+        <a href="#stats" class="nav-link" id="nav-stats">Pencapaian</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Kontak</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary btn-sm" id="cta-navbar">Hubungi Kami</a>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#home" class="mobile-link" id="mob-home">Beranda</a>
+      <a href="#about" class="mobile-link" id="mob-about">Tentang Kami</a>
+      <a href="#services" class="mobile-link" id="mob-services">Layanan</a>
+      <a href="#team" class="mobile-link" id="mob-team">Tim Kami</a>
+      <a href="#stats" class="mobile-link" id="mob-stats">Pencapaian</a>
+      <a href="#contact" class="mobile-link" id="mob-contact">Kontak</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-content" id="hero-content">
+        <div class="badge" id="hero-badge">
+          <span class="badge-dot"></span>
+          Inovasi Teknologi 2024
+        </div>
+        <h1 class="hero-title" id="hero-title">
+          Transformasi Digital<br/>
+          <span class="gradient-text">Tanpa Batas</span>
+        </h1>
+        <p class="hero-desc" id="hero-desc">
+          Kami membangun solusi teknologi cerdas yang mendorong pertumbuhan bisnis Anda ke level berikutnya. Dari pengembangan software hingga AI & Cloud, kami siap menjadi mitra transformasi digital Anda.
+        </p>
+        <div class="hero-actions" id="hero-actions">
+          <a href="#services" class="btn btn-primary" id="btn-explore">Jelajahi Layanan</a>
+          <a href="#about" class="btn btn-outline" id="btn-about-hero">Pelajari Lebih Lanjut</a>
+        </div>
+
+        <div class="hero-partners" id="hero-partners">
+          <span class="partners-label">Dipercaya oleh:</span>
+          <div class="partners-logos">
+            <div class="partner-logo">Telkom</div>
+            <div class="partner-logo">BCA</div>
+            <div class="partner-logo">Gojek</div>
+            <div class="partner-logo">Tokopedia</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="hero-visual">
+        <div class="hero-card-container">
+          <div class="floating-card card-top" id="float-card-1">
+            <div class="card-icon card-icon-blue">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/></svg>
+            </div>
+            <div class="card-info">
+              <div class="card-metric">+248%</div>
+              <div class="card-label">Peningkatan Efisiensi</div>
+            </div>
+          </div>
+
+          <div class="hero-img-wrapper">
+            <img src="hero.jpg" alt="NexaCore Technology Hero" class="hero-img" id="hero-img" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='flex'"/>
+            <div id="hero-fallback" class="hero-img-fallback">
+              <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="60" r="60" fill="url(#heroFallGrad)"/>
+                <path d="M30 50L60 35L90 50V70L60 85L30 70V50Z" stroke="white" stroke-width="3" fill="none"/>
+                <circle cx="60" cy="60" r="12" fill="white" fill-opacity="0.9"/>
+                <defs>
+                  <linearGradient id="heroFallGrad" x1="0" y1="0" x2="120" y2="120">
+                    <stop offset="0%" stop-color="#4F46E5"/>
+                    <stop offset="100%" stop-color="#7C3AED"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <div class="floating-card card-bottom" id="float-card-2">
+            <div class="card-icon card-icon-purple">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="card-info">
+              <div class="card-metric">500+ Klien</div>
+              <div class="card-label">Di seluruh Indonesia</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" id="about-visual">
+          <div class="about-img-block">
+            <div class="about-badge-card" id="about-badge">
+              <div class="about-badge-icon">🏆</div>
+              <div>
+                <div class="about-badge-title">Best Tech Company</div>
+                <div class="about-badge-sub">Indonesia 2023</div>
+              </div>
+            </div>
+            <div class="about-illustration">
+              <div class="about-hexgrid">
+                <div class="hex hex-1"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                <div class="hex hex-2"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                <div class="hex hex-3"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+                <div class="hex hex-4"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <div class="hex hex-5"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+                <div class="hex hex-6"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/></svg></div>
+                <div class="hex hex-center"><span style="font-size:28px">⚡</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content" id="about-content">
+          <div class="section-label">Tentang Kami</div>
+          <h2 class="section-title">Kami Membangun <span class="gradient-text">Masa Depan Digital</span></h2>
+          <p class="about-desc">
+            NexaCore Technology didirikan pada 2015 dengan visi menjadi katalis transformasi digital di Indonesia. Selama hampir satu dekade, kami telah membantu ratusan perusahaan dari berbagai industri mengadopsi teknologi mutakhir yang efisien dan skalabel.
+          </p>
+          <p class="about-desc">
+            Tim kami terdiri dari 200+ insinyur, desainer, dan konsultan berpengalaman yang berkomitmen menghadirkan solusi inovatif, bukan sekadar produk. Kami percaya bahwa teknologi terbaik adalah teknologi yang benar-benar memecahkan masalah nyata bisnis Anda.
+          </p>
+
+          <div class="about-values" id="about-values">
+            <div class="value-item">
+              <div class="value-icon">🎯</div>
+              <div>
+                <div class="value-title">Berorientasi Hasil</div>
+                <div class="value-desc">Setiap solusi kami dirancang untuk memberikan dampak bisnis nyata dan terukur</div>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🔒</div>
+              <div>
+                <div class="value-title">Keamanan Terjamin</div>
+                <div class="value-desc">Standar keamanan enterprise-grade di setiap lini produk dan layanan kami</div>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🚀</div>
+              <div>
+                <div class="value-title">Inovasi Berkelanjutan</div>
+                <div class="value-desc">Selalu selangkah lebih maju dengan adopsi teknologi terkini</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" id="btn-about-cta">Mulai Kolaborasi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Layanan Kami</div>
+        <h2 class="section-title">Solusi Teknologi <span class="gradient-text">Komprehensif</span></h2>
+        <p class="section-desc">Dari strategi hingga implementasi, kami menyediakan rangkaian layanan lengkap untuk kebutuhan digital bisnis Anda</p>
+      </div>
+
+      <div class="services-grid" id="services-grid">
+        <div class="service-card" id="svc-1">
+          <div class="service-icon-wrap" style="background: linear-gradient(135deg, #EEF2FF, #E0E7FF);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4F46E5" stroke-width="2"><polyline points="16,18 22,12 16,6"/><polyline points="8,6 2,12 8,18"/></svg>
+          </div>
+          <h3 class="service-title">Software Development</h3>
+          <p class="service-desc">Pengembangan aplikasi web dan mobile custom yang skalabel, cepat, dan sesuai kebutuhan bisnis spesifik Anda.</p>
+          <ul class="service-tags">
+            <li>Web App</li><li>Mobile App</li><li>API Integration</li>
+          </ul>
+        </div>
+
+        <div class="service-card featured" id="svc-2">
+          <div class="featured-badge">Populer</div>
+          <div class="service-icon-wrap" style="background: linear-gradient(135deg, #F5F3FF, #EDE9FE);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="service-title">Cloud Solutions</h3>
+          <p class="service-desc">Migrasi, arsitektur, dan manajemen cloud yang optimal. Kami bermitra dengan AWS, GCP, dan Azure untuk infrastruktur terbaik.</p>
+          <ul class="service-tags">
+            <li>AWS / GCP</li><li>DevOps</li><li>Kubernetes</li>
+          </ul>
+        </div>
+
+        <div class="service-card" id="svc-3">
+          <div class="service-icon-wrap" style="background: linear-gradient(135deg, #ECFEFF, #CFFAFE);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h1v6H9z"/><path d="M14 9h1v6h-1z"/></svg>
+          </div>
+          <h3 class="service-title">AI & Machine Learning</h3>
+          <p class="service-desc">Implementasi kecerdasan buatan untuk otomasi proses, analitik prediktif, dan pengalaman pengguna yang lebih cerdas.</p>
+          <ul class="service-tags">
+            <li>NLP</li><li>Computer Vision</li><li>Predictive Analytics</li>
+          </ul>
+        </div>
+
+        <div class="service-card" id="svc-4">
+          <div class="service-icon-wrap" style="background: linear-gradient(135deg, #F0FDF4, #DCFCE7);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="service-title">Cybersecurity</h3>
+          <p class="service-desc">Proteksi menyeluruh untuk aset digital Anda. Audit keamanan, penetration testing, dan implementasi standar ISO 27001.</p>
+          <ul class="service-tags">
+            <li>Pentest</li><li>SOC</li><li>Compliance</li>
+          </ul>
+        </div>
+
+        <div class="service-card" id="svc-5">
+          <div class="service-icon-wrap" style="background: linear-gradient(135deg, #FFFBEB, #FEF3C7);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h3 class="service-title">Data Analytics</h3>
+          <p class="service-desc">Ubah data mentah menjadi insight bisnis yang berharga. Business Intelligence, dashboard real-time, dan data warehouse modern.</p>
+          <ul class="service-tags">
+            <li>BI Dashboard</li><li>ETL Pipeline</li><li>Big Data</li>
+          </ul>
+        </div>
+
+        <div class="service-card" id="svc-6">
+          <div class="service-icon-wrap" style="background: linear-gradient(135deg, #FFF1F2, #FFE4E6);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+          </div>
+          <h3 class="service-title">IT Consulting</h3>
+          <p class="service-desc">Konsultasi strategis untuk transformasi digital end-to-end. Kami membantu Anda merencanakan roadmap teknologi yang tepat sasaran.</p>
+          <ul class="service-tags">
+            <li>Digital Strategy</li><li>IT Roadmap</li><li>Change Mgmt</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section id="stats" class="stats-section section">
+    <div class="stats-bg-gradient"></div>
+    <div class="container">
+      <div class="section-header" style="color: white;">
+        <div class="section-label" style="background: rgba(255,255,255,0.15); color: white; border-color: rgba(255,255,255,0.3);">Pencapaian Kami</div>
+        <h2 class="section-title" style="color: white;">Angka yang Berbicara</h2>
+        <p class="section-desc" style="color: rgba(255,255,255,0.8);">Sejak 2015, kami terus bertumbuh dan memberikan dampak nyata bagi klien kami</p>
+      </div>
+
+      <div class="stats-grid" id="stats-grid">
+        <div class="stat-card" id="stat-1">
+          <div class="stat-num" data-target="500" data-suffix="+">0</div>
+          <div class="stat-label">Klien Aktif</div>
+          <div class="stat-desc">Dari startup hingga enterprise di seluruh Asia Tenggara</div>
+        </div>
+        <div class="stat-card" id="stat-2">
+          <div class="stat-num" data-target="1200" data-suffix="+">0</div>
+          <div class="stat-label">Proyek Selesai</div>
+          <div class="stat-desc">Berbagai industri dari fintech, healthtech, hingga e-commerce</div>
+        </div>
+        <div class="stat-card" id="stat-3">
+          <div class="stat-num" data-target="200" data-suffix="+">0</div>
+          <div class="stat-label">Tim Expert</div>
+          <div class="stat-desc">Engineer, designer, dan konsultan berpengalaman</div>
+        </div>
+        <div class="stat-card" id="stat-4">
+          <div class="stat-num" data-target="98" data-suffix="%">0</div>
+          <div class="stat-label">Kepuasan Klien</div>
+          <div class="stat-desc">Rating kepuasan berdasarkan survey tahunan klien kami</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM ===== -->
+  <section id="team" class="team section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Tim Kami</div>
+        <h2 class="section-title">Orang-Orang di Balik <span class="gradient-text">Inovasi</span></h2>
+        <p class="section-desc">Bertemu dengan para pemimpin visioner yang menggerakkan NexaCore Technology menuju masa depan</p>
+      </div>
+
+      <div class="team-grid" id="team-grid">
+        <div class="team-card" id="team-card-1">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" id="team-av-1" style="background: linear-gradient(135deg, #4F46E5, #7C3AED);">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="22" r="12" fill="rgba(255,255,255,0.9)"/><path d="M8 52c0-12.15 9.85-22 22-22s22 9.85 22 22" fill="rgba(255,255,255,0.75)"/></svg>
+            </div>
+            <div class="team-social">
+              <a href="#" class="social-btn" id="linkedin-t1" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="team-name">Budi Santoso</h3>
+          <div class="team-role">Chief Executive Officer</div>
+          <p class="team-bio">Visioner dengan 15+ tahun pengalaman di industri teknologi. Memimpin NexaCore sejak hari pertama dengan fokus pada inovasi berkelanjutan.</p>
+        </div>
+
+        <div class="team-card" id="team-card-2">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" id="team-av-2" style="background: linear-gradient(135deg, #7C3AED, #DB2777);">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="22" r="12" fill="rgba(255,255,255,0.9)"/><path d="M8 52c0-12.15 9.85-22 22-22s22 9.85 22 22" fill="rgba(255,255,255,0.75)"/></svg>
+            </div>
+            <div class="team-social">
+              <a href="#" class="social-btn" id="linkedin-t2" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="team-name">Sari Dewi Rahma</h3>
+          <div class="team-role">Chief Technology Officer</div>
+          <p class="team-bio">Arsitek sistem terdistribusi dengan keahlian mendalam di cloud computing dan AI. Alumni MIT dengan 12 tahun riset dan pengembangan teknologi.</p>
+        </div>
+
+        <div class="team-card" id="team-card-3">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" id="team-av-3" style="background: linear-gradient(135deg, #06B6D4, #10B981);">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="22" r="12" fill="rgba(255,255,255,0.9)"/><path d="M8 52c0-12.15 9.85-22 22-22s22 9.85 22 22" fill="rgba(255,255,255,0.75)"/></svg>
+            </div>
+            <div class="team-social">
+              <a href="#" class="social-btn" id="linkedin-t3" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="team-name">Rian Firmansyah</h3>
+          <div class="team-role">Head of Product</div>
+          <p class="team-bio">Product strategist yang passionate pada user experience. Telah meluncurkan 30+ produk digital sukses di berbagai vertikal industri.</p>
+        </div>
+
+        <div class="team-card" id="team-card-4">
+          <div class="team-avatar-wrap">
+            <div class="team-avatar" id="team-av-4" style="background: linear-gradient(135deg, #F59E0B, #EF4444);">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="22" r="12" fill="rgba(255,255,255,0.9)"/><path d="M8 52c0-12.15 9.85-22 22-22s22 9.85 22 22" fill="rgba(255,255,255,0.75)"/></svg>
+            </div>
+            <div class="team-social">
+              <a href="#" class="social-btn" id="linkedin-t4" aria-label="LinkedIn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="team-name">Mega Putri Sari</h3>
+          <div class="team-role">Chief Design Officer</div>
+          <p class="team-bio">Design leader dengan keahlian UX research dan design system. Membangun pengalaman digital yang indah sekaligus intuitif untuk jutaan pengguna.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Testimoni</div>
+        <h2 class="section-title">Apa Kata <span class="gradient-text">Klien Kami</span></h2>
+      </div>
+
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonial-card" id="testi-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"NexaCore membantu kami memigrasikan seluruh infrastruktur ke cloud dalam waktu 3 bulan. Hasilnya luar biasa — cost turun 40% dan performa naik drastis."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #4F46E5, #7C3AED);">AH</div>
+            <div>
+              <div class="testi-name">Ahmad Haris</div>
+              <div class="testi-company">CTO, FinEase Indonesia</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="testi-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Tim NexaCore sangat profesional dan responsif. Aplikasi mobile yang mereka bangun untuk kami sudah digunakan oleh 2 juta pengguna aktif. Sangat puas!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #DB2777, #7C3AED);">LN</div>
+            <div>
+              <div class="testi-name">Linda Nirmala</div>
+              <div class="testi-company">CEO, HealthHub ID</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" id="testi-3">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Implementasi AI untuk sistem rekomendasi kami meningkatkan conversion rate sebesar 35%. NexaCore benar-benar memahami kebutuhan bisnis kami."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #10B981, #06B6D4);">RS</div>
+            <div>
+              <div class="testi-name">Rizky Sunaryo</div>
+              <div class="testi-company">VP Digital, RetailMart Group</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section bg-alt">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info" id="contact-info">
+          <div class="section-label">Kontak</div>
+          <h2 class="section-title">Siap Memulai <span class="gradient-text">Perjalanan Digital?</span></h2>
+          <p class="about-desc">Hubungi kami sekarang dan konsultasikan kebutuhan teknologi bisnis Anda. Tim kami siap membantu Anda menemukan solusi terbaik.</p>
+
+          <div class="contact-details" id="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Alamat</div>
+                <div class="contact-val">Jl. Sudirman No. 123, Jakarta Selatan 12190, Indonesia</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42C1.6 2.3 2.4 1.5 3.52 1.5h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.1 6.1l1.78-1.78a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.04z"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Telepon</div>
+                <div class="contact-val">+62 21 5000 1234</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-val">hello@nexacore.id</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Jam Operasional</div>
+                <div class="contact-val">Senin–Jumat, 09:00–18:00 WIB</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" id="contact-form-wrap">
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <h3 class="form-title">Kirim Pesan</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Nama Lengkap</label>
+                <input type="text" id="f-name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="email" placeholder="john@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-company">Nama Perusahaan</label>
+              <input type="text" id="f-company" name="company" placeholder="PT. Perusahaan Anda" />
+            </div>
+            <div class="form-group">
+              <label for="f-service">Layanan yang Diminati</label>
+              <select id="f-service" name="service">
+                <option value="">Pilih Layanan...</option>
+                <option value="software">Software Development</option>
+                <option value="cloud">Cloud Solutions</option>
+                <option value="ai">AI & Machine Learning</option>
+                <option value="security">Cybersecurity</option>
+                <option value="data">Data Analytics</option>
+                <option value="consulting">IT Consulting</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f-message">Pesan</label>
+              <textarea id="f-message" name="message" rows="4" placeholder="Ceritakan kebutuhan teknologi Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+              <span id="btn-text">Kirim Pesan</span>
+              <svg id="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9 22,2"/></svg>
+            </button>
+            <div class="form-success" id="form-success">
+              ✅ Terima kasih! Pesan Anda telah terkirim. Tim kami akan menghubungi Anda dalam 1×24 jam.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo" id="footer-logo">
+            <div class="logo-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect width="32" height="32" rx="8" fill="url(#footerLogoGrad)"/>
+                <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+                <circle cx="16" cy="16" r="3" fill="white"/>
+                <defs>
+                  <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="32" y2="32">
+                    <stop offset="0%" stop-color="#4F46E5"/>
+                    <stop offset="100%" stop-color="#7C3AED"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <span class="logo-text">NexaCore</span>
+          </a>
+          <p class="footer-tagline">Transformasi digital untuk bisnis yang lebih maju, efisien, dan siap masa depan.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" id="fs-linkedin" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="footer-social-link" id="fs-twitter" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="footer-social-link" id="fs-ig" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Layanan</h4>
+          <ul class="footer-links">
+            <li><a href="#services" id="fl-sw">Software Development</a></li>
+            <li><a href="#services" id="fl-cl">Cloud Solutions</a></li>
+            <li><a href="#services" id="fl-ai">AI & Machine Learning</a></li>
+            <li><a href="#services" id="fl-sec">Cybersecurity</a></li>
+            <li><a href="#services" id="fl-da">Data Analytics</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Perusahaan</h4>
+          <ul class="footer-links">
+            <li><a href="#about" id="fl-about">Tentang Kami</a></li>
+            <li><a href="#team" id="fl-team">Tim Kami</a></li>
+            <li><a href="#stats" id="fl-career">Karir</a></li>
+            <li><a href="#" id="fl-blog">Blog & Insight</a></li>
+            <li><a href="#contact" id="fl-contact">Hubungi Kami</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Newsletter</h4>
+          <p class="footer-newsletter-desc">Dapatkan update terbaru tentang tren teknologi dan insight bisnis digital.</p>
+          <div class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="email@kamu.com" aria-label="Email newsletter" />
+            <button type="button" class="btn btn-primary btn-sm" id="newsletter-btn" onclick="handleNewsletter()">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2024 NexaCore Technology. Semua hak dilindungi.</div>
+        <div class="footer-legal">
+          <a href="#" id="fl-privacy">Privasi</a>
+          <a href="#" id="fl-terms">Ketentuan</a>
+          <a href="#" id="fl-sitemap">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Kembali ke atas" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18,15 12,9 6,15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
